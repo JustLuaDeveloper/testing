@@ -1,0 +1,6 @@
+[
+    "[id*='google_ads']",
+    ".ad_unit",
+    "[id*='google_ads_iframe']",
+    "#google_image_div"
+]
